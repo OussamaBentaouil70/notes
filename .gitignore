@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.spec
+
+# PyInstaller temporary files (if any, though dist/ covers it)
+*.pyz
+
+# IDE / editor folders
+.vscode/
+.idea/
+.DS_Store
+.DS_Store?
+
+# macOS specific
+__MACOSX/
+
+# Windows files
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+
+# SQLite DBs generated locally by the app
+*.db
+data/
